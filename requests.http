@@ -1,0 +1,24 @@
+### Create Product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "Mobile",
+  "price": 20000,
+  "stock": 10
+}
+
+### Create Order
+POST http://localhost:3000/orders
+Content-Type: application/json
+
+{
+  "productId": 1,
+  "quantity": 2
+}
+
+### Get All Orders (Analytics)
+GET http://localhost:3000/analytics/allorders
+
+### Overall Revenue
+GET http://localhost:3000/analytics/alltotalrevenue
